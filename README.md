@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Archived project.** CityScope no longer maintains this repository or provides security updates. The code and documentation are here for reference. Review the dependencies before running the code.
+>
+> [Explore other CityScope projects](https://github.com/CityScope)
+
 # CSL_Andorra_COVID_Public
 Open source code repo for MIT-Andorra collaboration on modelling mobility behaviour and COVID-19 spread.
 
